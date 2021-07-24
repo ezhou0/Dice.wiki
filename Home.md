@@ -2,9 +2,7 @@ Welcome to the Dice wiki!
 
 # Background
 
-***
-
-This project features rolling animations of six different types of dice:
+This project was inspired by the games played by the NFF group. It features the rolling animations of six different types of dice:
 * 4 sided
 * 6 sided
 * 8 sided
@@ -12,4 +10,10 @@ This project features rolling animations of six different types of dice:
 * 12 sided
 * 20 sided
 
-This project was inspired by the games played by the NFF group.
+***
+# Technologies
+
+This project is built primarily using HTML and CSS, with some Javascript to initiate rolling animations and changing dice.
+
+
+
